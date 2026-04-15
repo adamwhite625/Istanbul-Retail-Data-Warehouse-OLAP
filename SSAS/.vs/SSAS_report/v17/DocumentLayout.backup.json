@@ -1,0 +1,131 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\WorkSpace\\is217\\doan\\SSAS_report\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CC05E0FD-3B8C-6B29-0C9B-D6EF07BEEED6}|SSAS_report\\SSAS_report.dwproj|D:\\WorkSpace\\is217\\doan\\SSAS_report\\SSAS_report\\Shopping DW4.dsv||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{CC05E0FD-3B8C-6B29-0C9B-D6EF07BEEED6}|SSAS_report\\SSAS_report.dwproj|solutionrelative:SSAS_report\\Shopping DW4.dsv||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC05E0FD-3B8C-6B29-0C9B-D6EF07BEEED6}|SSAS_report\\SSAS_report.dwproj|D:\\WorkSpace\\is217\\doan\\SSAS_report\\SSAS_report\\Shopping DW4.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{CC05E0FD-3B8C-6B29-0C9B-D6EF07BEEED6}|SSAS_report\\SSAS_report.dwproj|solutionrelative:SSAS_report\\Shopping DW4.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC05E0FD-3B8C-6B29-0C9B-D6EF07BEEED6}|SSAS_report\\SSAS_report.dwproj|D:\\WorkSpace\\is217\\doan\\SSAS_report\\SSAS_report\\Dim Date.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{CC05E0FD-3B8C-6B29-0C9B-D6EF07BEEED6}|SSAS_report\\SSAS_report.dwproj|solutionrelative:SSAS_report\\Dim Date.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC05E0FD-3B8C-6B29-0C9B-D6EF07BEEED6}|SSAS_report\\SSAS_report.dwproj|D:\\WorkSpace\\is217\\doan\\SSAS_report\\SSAS_report\\Dim Customer.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{CC05E0FD-3B8C-6B29-0C9B-D6EF07BEEED6}|SSAS_report\\SSAS_report.dwproj|solutionrelative:SSAS_report\\Dim Customer.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC05E0FD-3B8C-6B29-0C9B-D6EF07BEEED6}|SSAS_report\\SSAS_report.dwproj|D:\\WorkSpace\\is217\\doan\\SSAS_report\\SSAS_report\\Dim Mall.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{CC05E0FD-3B8C-6B29-0C9B-D6EF07BEEED6}|SSAS_report\\SSAS_report.dwproj|solutionrelative:SSAS_report\\Dim Mall.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC05E0FD-3B8C-6B29-0C9B-D6EF07BEEED6}|SSAS_report\\SSAS_report.dwproj|D:\\WorkSpace\\is217\\doan\\SSAS_report\\SSAS_report\\Dim Payment.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{CC05E0FD-3B8C-6B29-0C9B-D6EF07BEEED6}|SSAS_report\\SSAS_report.dwproj|solutionrelative:SSAS_report\\Dim Payment.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC05E0FD-3B8C-6B29-0C9B-D6EF07BEEED6}|SSAS_report\\SSAS_report.dwproj|D:\\WorkSpace\\is217\\doan\\SSAS_report\\SSAS_report\\Dim Category.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{CC05E0FD-3B8C-6B29-0C9B-D6EF07BEEED6}|SSAS_report\\SSAS_report.dwproj|solutionrelative:SSAS_report\\Dim Category.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Shopping DW4.cube [Design]",
+              "DocumentMoniker": "D:\\WorkSpace\\is217\\doan\\SSAS_report\\SSAS_report\\Shopping DW4.cube",
+              "RelativeDocumentMoniker": "SSAS_report\\Shopping DW4.cube",
+              "ToolTip": "D:\\WorkSpace\\is217\\doan\\SSAS_report\\SSAS_report\\Shopping DW4.cube [Design]",
+              "RelativeToolTip": "SSAS_report\\Shopping DW4.cube [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-05T13:57:35.524Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Dim Mall.dim [Design]",
+              "DocumentMoniker": "D:\\WorkSpace\\is217\\doan\\SSAS_report\\SSAS_report\\Dim Mall.dim",
+              "RelativeDocumentMoniker": "SSAS_report\\Dim Mall.dim",
+              "ToolTip": "D:\\is217\\doan\\SSAS_report\\SSAS_report\\Dim Mall.dim [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\is217\\doan\\SSAS_report\\SSAS_report\\Dim Mall.dim [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-05T14:23:23.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Dim Payment.dim [Design]",
+              "DocumentMoniker": "D:\\WorkSpace\\is217\\doan\\SSAS_report\\SSAS_report\\Dim Payment.dim",
+              "RelativeDocumentMoniker": "SSAS_report\\Dim Payment.dim",
+              "ToolTip": "D:\\is217\\doan\\SSAS_report\\SSAS_report\\Dim Payment.dim [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\is217\\doan\\SSAS_report\\SSAS_report\\Dim Payment.dim [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-05T14:21:41.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Dim Category.dim [Design]",
+              "DocumentMoniker": "D:\\WorkSpace\\is217\\doan\\SSAS_report\\SSAS_report\\Dim Category.dim",
+              "RelativeDocumentMoniker": "SSAS_report\\Dim Category.dim",
+              "ToolTip": "D:\\is217\\doan\\SSAS_report\\SSAS_report\\Dim Category.dim [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\is217\\doan\\SSAS_report\\SSAS_report\\Dim Category.dim [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-05T14:21:08.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dim Customer.dim [Design]",
+              "DocumentMoniker": "D:\\WorkSpace\\is217\\doan\\SSAS_report\\SSAS_report\\Dim Customer.dim",
+              "RelativeDocumentMoniker": "SSAS_report\\Dim Customer.dim",
+              "ToolTip": "D:\\is217\\doan\\SSAS_report\\SSAS_report\\Dim Customer.dim [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\is217\\doan\\SSAS_report\\SSAS_report\\Dim Customer.dim [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-05T14:18:22.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Shopping DW4.dsv [Design]",
+              "DocumentMoniker": "D:\\WorkSpace\\is217\\doan\\SSAS_report\\SSAS_report\\Shopping DW4.dsv",
+              "RelativeDocumentMoniker": "SSAS_report\\Shopping DW4.dsv",
+              "ToolTip": "D:\\WorkSpace\\is217\\doan\\SSAS_report\\SSAS_report\\Shopping DW4.dsv [Design]",
+              "RelativeToolTip": "SSAS_report\\Shopping DW4.dsv [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-05T13:48:58.069Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dim Date.dim [Design]",
+              "DocumentMoniker": "D:\\WorkSpace\\is217\\doan\\SSAS_report\\SSAS_report\\Dim Date.dim",
+              "RelativeDocumentMoniker": "SSAS_report\\Dim Date.dim",
+              "ToolTip": "D:\\WorkSpace\\is217\\doan\\SSAS_report\\SSAS_report\\Dim Date.dim [Design]",
+              "RelativeToolTip": "SSAS_report\\Dim Date.dim [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-05T14:22:13.111Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

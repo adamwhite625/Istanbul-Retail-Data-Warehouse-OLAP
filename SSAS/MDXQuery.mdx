@@ -1,0 +1,121 @@
+--cau 1
+SELECT
+    [Measures].[DoanhThu] ON COLUMNS
+FROM
+    [Shopping DW4];
+
+
+--cau 2
+SELECT
+    [Measures].[SoLuongBan] ON COLUMNS
+FROM
+    [Shopping DW4];
+
+--cau 3
+SELECT
+    [Measures].[Doanh Thu Trung Binh (ATV)] ON COLUMNS
+FROM
+    [Shopping DW4];
+
+--cau 4
+SELECT
+    [Measures].[So SP Trung Binh Tren Hoa Don] ON COLUMNS
+FROM
+    [Shopping DW4];
+
+--cau 5
+SELECT
+    [Measures].[DoanhThu] ON COLUMNS,
+    [Dim Customer].[Gender].[Gender].MEMBERS ON ROWS
+FROM
+    [Shopping DW4];
+
+--cau6
+SELECT
+    [Measures].[Doanh Thu Trung Binh (ATV)] ON COLUMNS,
+    [Dim Customer].[Gender].[Gender].MEMBERS ON ROWS
+FROM
+    [Shopping DW4];
+
+--cau 7
+SELECT
+    {[Measures].[DoanhThu]} ON COLUMNS,
+    TOPCOUNT(
+        [Dim Category].[Category].[Category].MEMBERS,
+        5,
+        [Measures].[DoanhThu]
+    ) ON ROWS
+FROM
+    [Shopping DW4];
+
+--cau 8
+SELECT
+    {[Measures].[Doanh Thu Trung Binh (ATV)]} ON COLUMNS,
+    TOPCOUNT(
+        [Dim Mall].[Shopping Mall].[Shopping Mall].MEMBERS,
+        3,
+        [Measures].[Doanh Thu Trung Binh (ATV)]
+    ) ON ROWS
+FROM
+    [Shopping DW4];
+
+--cau 9
+SELECT
+    { [Measures].[DoanhThu], [Measures].[SoLuongBan] } ON COLUMNS,
+    [Dim Date].[Year].[Year].MEMBERS ON ROWS
+FROM
+    [Shopping DW4];
+
+--cau 10
+SELECT
+    { [Measures].[Doanh Thu Trung Binh (ATV)], [Measures].[So SP Trung Binh Tren Hoa Don] } ON COLUMNS,
+    [Dim Date].[Year].[Year].MEMBERS ON ROWS
+FROM
+    [Shopping DW4];
+
+--cau 11
+SELECT
+    [Measures].[DoanhThu] ON COLUMNS,
+    [Dim Payment].[Payment Method].[Payment Method].MEMBERS ON ROWS
+FROM
+    [Shopping DW4];
+
+--cau 12
+SELECT
+    [Measures].[So SP Trung Binh Tren Hoa Don] ON COLUMNS,
+    TOPCOUNT(
+        [Dim Mall].[Shopping Mall].[Shopping Mall].MEMBERS,
+        1,
+        [Measures].[So SP Trung Binh Tren Hoa Don]
+    ) ON ROWS
+FROM
+    [Shopping DW4];
+
+--cau 13
+SELECT
+    [Measures].[DoanhThu] ON COLUMNS,
+    [Dim Date].[Quarter].[Quarter].MEMBERS ON ROWS
+FROM
+    [Shopping DW4]
+WHERE
+    ( [Dim Date].[Year].&[2022] ); -- L?c (Slice) theo n?m 2022
+
+--cau 14
+SELECT
+    [Measures].[DoanhThu] ON COLUMNS,
+    [Dim Category].[Category].[Category].MEMBERS ON ROWS
+FROM
+    [Shopping DW4]
+WHERE
+    ( [Dim Customer].[Gender].&[Female] ); -- L?c (Slice) theo Gi?i tính
+
+--cau 15
+SELECT
+    [Measures].[DoanhThu] ON COLUMNS
+FROM
+    [Shopping DW4]
+WHERE
+    ( 
+      [Dim Category].[Category].&[Clothing], -- Chi?u 1
+      [Dim Mall].[Shopping Mall].&[Mall of Istanbul] -- Chi?u 2
+    );
